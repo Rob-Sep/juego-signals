@@ -1,0 +1,19 @@
+<div class="container">
+  <h1>🎲 Juego de Números</h1>
+  <p>¿Podrás obtener el número 7? ¡Pon a prueba tu suerte!</p>
+
+  <div class="panel">
+    <div class="numero" *ngIf="numeroActual() > 0">
+      {{ numeroActual() }}
+    </div>
+
+    <p class="mensaje">{{ estadoJuego() }}</p>
+    <p class="intentos">Intentos: <strong>{{ intentos() }}</strong></p>
+
+    <div class="acciones">
+      <button (click)="generarNumero()" class="btn-primary" [disabled]="haGanado()">Generar número</button>
+      <button (click)="reiniciar()" class="btn-secondary">Reiniciar</button>
+      <a routerLink="/home" class="btn-link">Volver al inicio</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.brand {
+  color: #dd0031;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+.nav a:hover { color: #dd0031; }
+
+.app-main {
+  padding: 2rem;
+}
